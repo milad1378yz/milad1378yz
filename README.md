@@ -8,7 +8,7 @@ I am a PhD student in Electrical and Computer Engineering at the University of B
 
 Rubric Response Theory (RRT) uses item response theory to score LLM responses and select which rubric criteria to judge during reinforcement learning.
 
-[Project page](https://milad1378yz.github.io/rrt/) · [Paper](https://arxiv.org/abs/2609.35646) · [Code](https://github.com/milad1378yz/rrt) · [Video](https://www.youtube.com/watch?v=EjtWicbvJr0)
+[Project page](https://milad1378yz.github.io/rrt/) · [Paper](https://openreview.net/forum?id=cMlT1B1jE2) · [Code](https://github.com/milad1378yz/rrt) · [Video](https://www.youtube.com/watch?v=EjtWicbvJr0)
 
 <!--
 ## Selected Research
