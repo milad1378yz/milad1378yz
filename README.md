@@ -1,10 +1,17 @@
 # Milad Yazdani
 
 I am a PhD student in Electrical and Computer Engineering at the University of British Columbia (UBC). My research focuses on generative modeling, reinforcement learning, and AI-driven search and optimization, with applications in medical imaging, multi-agent systems, mathematical optimization, and computational design.
+
+## Featured research
+
+**[Rubric Rewards from Item Response Theory](https://milad1378yz.github.io/rrt/)** · ICLR 2027
+
+Rubric Response Theory (RRT) uses item response theory to score LLM responses and select which rubric criteria to judge during reinforcement learning.
+
+[Project page](https://milad1378yz.github.io/rrt/) · [Paper](https://arxiv.org/abs/2609.35646) · [Code](https://github.com/milad1378yz/rrt) · [Video](https://www.youtube.com/watch?v=EjtWicbvJr0)
+
 <!--
 ## Selected Research
-
-- **[RRT](https://github.com/milad1378yz/rrt)** ([paper](https://arxiv.org/pdf/2609.35646)): Applies item response theory to reduce evaluation costs in rubric-based LLM training.
 
 - **[MOTFM](https://github.com/milad1378yz/MOTFM)** ([MICCAI, 2025](https://papers.miccai.org/miccai-2025/0343-Paper1056.html)): Develops an optimal transport flow matching framework for efficient 2D and 3D medical image synthesis.
 
